@@ -1,0 +1,159 @@
+{
+  "skills": {
+    "academic-cv-builder": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "5eb3a9adf13eb6be06455ab61c4b1226d1803bf75137ac9f68f73ac3edb691fd",
+      "skillPath": "skills/academic-cv-builder/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "application-form-filler": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "c45809b978517bed5235bf2070b4d929400f7feca0e5c36830126b7d1d64f916",
+      "skillPath": "skills/application-form-filler/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "career-changer-translator": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "67ed2d49d6e910cc8cc65903eabc8c64a968fa28207056c68ec74a4848947240",
+      "skillPath": "skills/career-changer-translator/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "cold-email-writer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "7a77440fccc7c3846cfcef6c84e1251c09537e7ecaf3d397800060c42eadf77e",
+      "skillPath": "skills/cold-email-writer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "cover-letter-generator": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "86d0f4ab6385cfad3b1da90b1c91613d4f7dc0738361b529732b8178c533c625",
+      "skillPath": "skills/cover-letter-generator/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "creative-portfolio-resume": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "0b43565533b31c9d4e177ec1415b94e4d7bebf77c46a09cd1abd4100759fe859",
+      "skillPath": "skills/creative-portfolio-resume/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "executive-resume-writer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "8fe39726001a0d1036066d856d78d67b55c7387f48c4553e70c5afeb49d146c8",
+      "skillPath": "skills/executive-resume-writer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "interview-prep-generator": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "43031eb37a951172bf1ce53abbcca91ab4b04ba9c0b02a0de187cf73b8efc04a",
+      "skillPath": "skills/interview-prep-generator/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "job-description-analyzer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "e50bb780af3e43ed5dec3e89a5850579b2944dd1a638b6d59c5b198fcae7d022",
+      "skillPath": "skills/job-description-analyzer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "linkedin-profile-optimizer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "40d71f06875a53d8965479128844311839f5d87e7a4eef9c5f9a633234cf229d",
+      "skillPath": "skills/linkedin-profile-optimizer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "offer-comparison-analyzer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "b6b75b79ed12c213f638a7a22c6bcb80dfa0c6db01b99c80f1eb1e7bf7280a97",
+      "skillPath": "skills/offer-comparison-analyzer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "portfolio-case-study-writer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "fc7185ce58d0a03cc753e341836fc3d4f7c71cff6fa316c893a42bf7448f9494",
+      "skillPath": "skills/portfolio-case-study-writer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "reference-list-builder": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "e28f2e565962962406007321ce113facad8c1a1deba9b4ab94fb3903d2e78a7a",
+      "skillPath": "skills/reference-list-builder/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-ats-optimizer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "2f5a3267a0a7c1e63ebf22575e46556992ec821ead006f85122fa2c0960aa3e7",
+      "skillPath": "skills/resume-ats-optimizer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-bullet-writer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "51e277dea0f69a04de6a66b89797f3c84cf62c8d62370c2d144692e3f86c7d3b",
+      "skillPath": "skills/resume-bullet-writer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-formatter": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "6aa8bf91f5e3273ab313bbc213634bf9a7b59a8b86bc2f11298836d1059a303f",
+      "skillPath": "skills/resume-formatter/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-quantifier": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "8ddbbc5cb2acd0bdda68e616a8c89a00a4ad74d9e492c807844d6ea23975f9fa",
+      "skillPath": "skills/resume-quantifier/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-section-builder": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "33dc62e1f6b0f966f27080a19131ffef7e39eebba621ce3256ec9939485fb907",
+      "skillPath": "skills/resume-section-builder/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-tailor": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "6a492f7567cbb69e488b09dd35d34851d22f4a3a97f2f7223313c1f4aaa88b2b",
+      "skillPath": "skills/resume-tailor/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "resume-version-manager": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "7253287a9d8940b0ec4b788930f6d46a203d30239ae24a8a90346e8f30a90c5f",
+      "skillPath": "skills/resume-version-manager/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "salary-negotiation-prep": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "5934a6c563fbf404620ce28033b14a54ebba48e7d7ed01a6d5b7d1e512c2fe1d",
+      "skillPath": "skills/salary-negotiation-prep/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
+    "tech-resume-optimizer": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "b629fc5487680f1abfeb0721d3ccc34b0784470a2fa941313795fc94a76723cd",
+      "skillPath": "skills/tech-resume-optimizer/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
